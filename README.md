@@ -15,7 +15,7 @@ Five true-black watch faces for the Amazfit Active 2 (Square), 390 × 450, Zepp 
 ## Install
 
 1. In the Zepp app, open **Profile > Settings > About** and tap the Zepp logo seven times to turn on Developer Mode.
-2. Go to **Profile > your watch > Developer Mode** and tap **Scan**.
+2. Go to **Device > your watch > General > Developer Mode**, tap **+** at the top right and choose **Scan**. Older Zepp versions keep Developer Mode under **Profile > your watch**.
 3. Scan one code at a time from another screen and confirm the install.
 4. To switch faces, press and hold the watch face and swipe.
 
