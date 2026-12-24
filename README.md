@@ -1,6 +1,6 @@
 # Amazfit Active 2 Square watch faces
 
-Sixteen watch faces for the Amazfit Active 2 (Square), 390 × 450, Zepp OS 5: a first set of five, Meridian on five more backgrounds, and six with a big colourful time. Each has its own always-on version.
+Seventeen watch faces for the Amazfit Active 2 (Square), 390 × 450, Zepp OS 5: a first set of five, Meridian on six more backgrounds (one of them moving), and six with a big colourful time. Each has its own always-on version.
 
 ![Previews of all five faces](previews.png)
 
@@ -23,6 +23,11 @@ Sixteen watch faces for the Amazfit Active 2 (Square), 390 × 450, Zepp OS 5: a 
 | **Meridian Aurora** | Green and violet northern lights over black | <img src="qr-meridian-aurora.png" width="200" alt="Install code for Meridian Aurora"> |
 | **Meridian Porcelain** | A light dial with dark hands | <img src="qr-meridian-porcelain.png" width="200" alt="Install code for Meridian Porcelain"> |
 | **Meridian Sky** | The scene follows the live weather | <img src="qr-meridian-sky.png" width="200" alt="Install code for Meridian Sky"> |
+| **Meridian Sky Live** | The same sky with moving weather: sun rays, drifting clouds, rain, snow, stars | <img src="qr-meridian-sky-live.png" width="200" alt="Install code for Meridian Sky Live"> |
+
+![Meridian Sky Live moving in eight kinds of weather](meridian-sky-live.gif)
+
+Sky Live moves only while the screen is lit. Its always-on screen is still and black.
 
 ## Colourful time
 
