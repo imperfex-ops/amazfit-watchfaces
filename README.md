@@ -1,6 +1,6 @@
 # Amazfit Active 2 Square watch faces
 
-Ten watch faces for the Amazfit Active 2 (Square), 390 × 450, Zepp OS 5: five on true black, and Meridian on five more backgrounds. Each has its own always-on version.
+Sixteen watch faces for the Amazfit Active 2 (Square), 390 × 450, Zepp OS 5: a first set of five, Meridian on five more backgrounds, and six with a big colourful time. Each has its own always-on version.
 
 ![Previews of all five faces](previews.png)
 
@@ -23,6 +23,21 @@ Ten watch faces for the Amazfit Active 2 (Square), 390 × 450, Zepp OS 5: five o
 | **Meridian Aurora** | Green and violet northern lights over black | <img src="qr-meridian-aurora.png" width="200" alt="Install code for Meridian Aurora"> |
 | **Meridian Porcelain** | A light dial with dark hands | <img src="qr-meridian-porcelain.png" width="200" alt="Install code for Meridian Porcelain"> |
 | **Meridian Sky** | The scene follows the live weather | <img src="qr-meridian-sky.png" width="200" alt="Install code for Meridian Sky"> |
+
+## Colourful time
+
+Weather, date, steps and battery around a big digital time, with numerals drawn for these faces.
+
+![Six colourful digital faces and their always-on screens](colourful-time.png)
+
+| Face | Look | Install code |
+|---|---|---|
+| **Sorbet Bright** | Big gradient time, yellow to pink to blue | <img src="qr-sorbet-bright.png" width="200" alt="Install code for Sorbet Bright"> |
+| **Sorbet Citrus** | Big gradient time, yellow to orange to red | <img src="qr-sorbet-citrus.png" width="200" alt="Install code for Sorbet Citrus"> |
+| **Sorbet Lagoon** | Big gradient time, mint to teal to deep blue | <img src="qr-sorbet-lagoon.png" width="200" alt="Install code for Sorbet Lagoon"> |
+| **Sorbet Berry** | Big gradient time, pink to violet | <img src="qr-sorbet-berry.png" width="200" alt="Install code for Sorbet Berry"> |
+| **Ribbon Lagoon** | Big striped time, teal and blue | <img src="qr-ribbon-lagoon.png" width="200" alt="Install code for Ribbon Lagoon"> |
+| **Ribbon Berry** | Big striped time, pink and violet | <img src="qr-ribbon-berry.png" width="200" alt="Install code for Ribbon Berry"> |
 
 ## Install
 
