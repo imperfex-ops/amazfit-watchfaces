@@ -1,6 +1,6 @@
 # Amazfit Active 2 Square watch faces
 
-Nineteen watch faces for the Amazfit Active 2 (Square), 390 × 450, Zepp OS 5: a first set of five, Meridian on six more backgrounds (one of them moving), two digital faces over the same moving weather, and six with a big colourful time. Each has its own always-on version.
+Twenty-one watch faces for the Amazfit Active 2 (Square), 390 × 450, Zepp OS 5: a first set of five, Meridian on six more backgrounds (one of them moving), two digital faces over the same moving weather, two Christmas faces, and six with a big colourful time. Each has its own always-on version.
 
 ![Previews of all five faces](previews.png)
 
@@ -11,6 +11,19 @@ Nineteen watch faces for the Amazfit Active 2 (Square), 390 × 450, Zepp OS 5: a
 | **Stack** | Oversized stacked digital: day, date, steps, battery | <img src="qr-stack.png" width="180" alt="Install code for Stack"> |
 | **Almanac** | Data-rich digital: weather, high and low, sunrise and sunset, steps, calories, battery | <img src="qr-almanac.png" width="180" alt="Install code for Almanac"> |
 | **Duet** | Analogue dial with a digital clock: weather, steps, day and date, battery | <img src="qr-duet.png" width="180" alt="Install code for Duet"> |
+
+## Noel 2264
+
+Two Christmas faces built on a telescope picture of NGC 2264, the Christmas Tree Cluster. The tree's lights twinkle while the screen is lit, and each one sits on a real star in the picture.
+
+![Noel 2264 Hands and Noel 2264 Lights with their always-on screens](noel-2264.gif)
+
+| Face | Time | Install code |
+|---|---|---|
+| **Noel 2264 Hands** | Hands, with coloured lights for the hours | <img src="qr-noel-hands.png" width="200" alt="Install code for Noel 2264 Hands"> |
+| **Noel 2264 Lights** | Digits strung from small warm bulbs | <img src="qr-noel-lights.png" width="200" alt="Install code for Noel 2264 Lights"> |
+
+Picture credit: X-ray: NASA/CXC/SAO; Optical: T.A. Rector (NRAO/AUI/NSF and NOIRLab/NSF/AURA) and B.A. Wolpa (NOIRLab/NSF/AURA); Infrared: NASA/NSF/IPAC/CalTech/Univ. of Massachusetts; Image Processing: NASA/CXC/SAO/L. Frattare & J. Major. [Original picture](https://chandra.si.edu/photo/2023/ngc2264/). NOIRLab releases its images under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes made here: cropped, edges darkened, and some stars brightened and animated. None of the credited organisations endorses these faces.
 
 ## Meridian backgrounds
 
