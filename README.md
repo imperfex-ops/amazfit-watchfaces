@@ -1,6 +1,6 @@
 # Amazfit Active 2 Square watch faces
 
-Seventeen watch faces for the Amazfit Active 2 (Square), 390 × 450, Zepp OS 5: a first set of five, Meridian on six more backgrounds (one of them moving), and six with a big colourful time. Each has its own always-on version.
+Nineteen watch faces for the Amazfit Active 2 (Square), 390 × 450, Zepp OS 5: a first set of five, Meridian on six more backgrounds (one of them moving), two digital faces over the same moving weather, and six with a big colourful time. Each has its own always-on version.
 
 ![Previews of all five faces](previews.png)
 
@@ -27,7 +27,18 @@ Seventeen watch faces for the Amazfit Active 2 (Square), 390 × 450, Zepp OS 5: 
 
 ![Meridian Sky Live moving in eight kinds of weather](meridian-sky-live.gif)
 
-Sky Live moves only while the screen is lit. Its always-on screen is still and black.
+Sky Live moves only while the screen is lit. Its always-on screen is still and black. Version 1.0.1 keeps clouds whole when they drift behind the numbers.
+
+## Sky Digital
+
+The moving weather from Meridian Sky Live under a digital clock, with weather, date, steps and battery. The hours are as thick as Meridian's hour hand and the minutes as thin as its minute hand.
+
+![Sky Digital Low and Sky Digital Tall in four kinds of weather](sky-digital.gif)
+
+| Face | Layout | Install code |
+|---|---|---|
+| **Sky Digital Low** | Open sky on top, time below | <img src="qr-sky-digital-low.png" width="200" alt="Install code for Sky Digital Low"> |
+| **Sky Digital Tall** | Taller time across the middle | <img src="qr-sky-digital-tall.png" width="200" alt="Install code for Sky Digital Tall"> |
 
 ## Colourful time
 
