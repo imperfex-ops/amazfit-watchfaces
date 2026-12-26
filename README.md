@@ -1,6 +1,6 @@
 # Amazfit Active 2 Square watch faces
 
-Twenty-one watch faces for the Amazfit Active 2 (Square), 390 × 450, Zepp OS 5: a first set of five, Meridian on six more backgrounds (one of them moving), two digital faces over the same moving weather, two Christmas faces, and six with a big colourful time. Each has its own always-on version.
+Twenty-two watch faces for the Amazfit Active 2 (Square), 390 × 450, Zepp OS 5: a first set of five, Meridian on six more backgrounds (one of them moving), two digital faces over the same moving weather, three Christmas faces, and six with a big colourful time. Each has its own always-on version.
 
 ![Previews of all five faces](previews.png)
 
@@ -11,6 +11,16 @@ Twenty-one watch faces for the Amazfit Active 2 (Square), 390 × 450, Zepp OS 5:
 | **Stack** | Oversized stacked digital: day, date, steps, battery | <img src="qr-stack.png" width="180" alt="Install code for Stack"> |
 | **Almanac** | Data-rich digital: weather, high and low, sunrise and sunset, steps, calories, battery | <img src="qr-almanac.png" width="180" alt="Install code for Almanac"> |
 | **Duet** | Analogue dial with a digital clock: weather, steps, day and date, battery | <img src="qr-duet.png" width="180" alt="Install code for Duet"> |
+
+## Jumper
+
+A knitted Christmas jumper: stitched digits, two reindeer, and trees whose small lights glow while the screen is lit. It shows the date, steps and battery.
+
+![Jumper and its always-on screen](xmas-jumper.gif)
+
+| Face | Install code |
+|---|---|
+| **Jumper** | <img src="qr-xmas-jumper.png" width="200" alt="Install code for Jumper"> |
 
 ## Noel 2264
 
